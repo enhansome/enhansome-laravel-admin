@@ -27,7 +27,7 @@ If you created or found something that make Laravel-admin more awesome, please s
 
 ## Essentials
 
-* [Laravel-admin Repo](https://github.com/z-song/laravel-admin) ⭐ 11,130 | 🐛 261 | 🌐 PHP | 📅 2026-05-02
+* [Laravel-admin Repo](https://github.com/z-song/laravel-admin) ⭐ 11,123 | 🐛 262 | 🌐 PHP | 📅 2026-05-02
 * [Laravel-admin Website](http://laravel-admin.org)
 * [Laravel-admin Docs](http://laravel-admin.org/docs)
 * [Laravel-admin Demo](http://demo.laravel-admin.org)
@@ -36,7 +36,7 @@ If you created or found something that make Laravel-admin more awesome, please s
 
 ### Tool
 
-* [wechat](https://github.com/Hanson/laravel-admin-wechat) ⭐ 241 | 🐛 10 | 🌐 PHP | 📅 2022-02-10 - Wechat Manager with EasyWeChat
+* [wechat](https://github.com/Hanson/laravel-admin-wechat) ⭐ 240 | 🐛 10 | 🌐 PHP | 📅 2022-02-10 - Wechat Manager with EasyWeChat
 * [helpers](https://github.com/laravel-admin-extensions/helpers) ⭐ 135 | 🐛 11 | 🌐 PHP | 📅 2022-04-10 - Several tools to help you in development, providing `scaffolding`, `database command line`, `artisan command line` and `Route list` four tools
 * [media-manager](https://github.com/laravel-admin-extensions/media-manager) ⭐ 133 | 🐛 21 | 🌐 Blade | 📅 2023-07-14 - Provides a web interface to manage local files
 * [log-viewer](https://github.com/laravel-admin-extensions/log-viewer) ⭐ 127 | 🐛 11 | 🌐 PHP | 📅 2022-02-20 - Log viewer for laravel
@@ -191,8 +191,8 @@ Add yours to the list, make a PR!
 
 Sites Running with Laravel-admin:
 
-<https://github.com/z-song/laravel-admin/issues/3043> ⭐ 11,130 | 🐛 261 | 🌐 PHP | 📅 2026-05-02
+<https://github.com/z-song/laravel-admin/issues/3043> ⭐ 11,123 | 🐛 262 | 🌐 PHP | 📅 2026-05-02
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-03._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-02._

@@ -21,7 +21,7 @@
                 "open_issues": 10,
                 "owner": "Hanson",
                 "repo": "laravel-admin-wechat",
-                "stars": 241,
+                "stars": 240,
                 "topics": []
               },
               "first_seen": "2026-08-28T16:49:51.388Z"
@@ -2033,7 +2033,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-03T04:07:21.871Z",
+    "last_updated": "2027-01-02T11:42:33.608Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of Laravel-admin resources",
@@ -2045,7 +2045,7 @@
       "open_issues": 0,
       "owner": "jxlwqq",
       "repo": "awesome-laravel-admin",
-      "stars": 227,
+      "stars": 226,
       "topics": [
         "awesome",
         "awesome-list",
